@@ -96,7 +96,8 @@ EarthCODE collections use the [SpatioTemporal Asset Catalog (STAC)](https://stac
 
 # 4. Visualisation
 
-Most of the datasets are part of one of the cubes, which in turn can be interactively visualised since they are in geozarr format. To open the visualisation click the "Explore Data" link in the ntoebooks, or go directly to the visualisation [website](https://sunnydean.github.io/ocean_cubes_vis/) . The site wraps a simple GeoZarr viewer and can be replaced with a compatible GeoZarr in any programming language or tool. 
+Most of the datasets are part of one of the cubes, which in turn can be interactively visualised since they are in geozarr format. To open the visualisation click the "Explore Data" link in the ntoebooks, or go directly to the visualisation [website](https://esa-earthcode.github.io/earthcode-dashboard/explore/?indicator=ocean_cube&x=180.0000&y=-69.3949&z=4.7113&datetime=2023-03-01&template=expert).
+
 Additionally, there are two notebooks if you are interested in converting your own data. They use a sample of the OceanSoda Dataset to demonstrate the conversions:
 
 1. [Visualising COGs](4_Visualizations/1_cog_visualisations.ipynb)
