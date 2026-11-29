@@ -34,11 +34,11 @@ If you are using the provided cloud platform environment these notebooks and env
 
 **You can directly start working in the environment. You can access this cloud environment during the week of the online pre-hackathon and the week after!**
 
-To request an account (only available during the workshop!), use your GitHub account to sign in at: https://workspace.ocean-hackathon.hub-otc-sc.eox.at.
+To request an account (only available during the workshop!), use your GitHub account to sign in at: https://workspace.earthcode-hackathon.hub-cf.eox.at/.
 
 To log in, you must have a [GitHub account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github).
 
-We will need to approve access for you to the online workspaces. You can then directly clone and open this workshop by following this link: https://workspace.ocean-hackathon.hub-otc-sc.eox.at/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FESA-EarthCODE%2Focean_hackathon&urlpath=lab%2Ftree%2Focean_hackathon%2F0_Introduction%2Fintro.ipynb&branch=main.
+We will need to approve access for you to the online workspaces. You can then directly clone and open this workshop by following this link: https://workspace.earthcode-hackathon.hub-cf.eox.at/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FESA-EarthCODE%2Focean_hackathon&urlpath=lab%2Ftree%2Focean_hackathon%2F0_Introduction%2Fintro.ipynb&branch=main.
 
 Make sure to select the correct environment size: **EOX JupyterLab with Dask-Gateway and Dask Extension, 8 GB RAM, 2 CPUs**. The original environment-selection example is shown below.
 
